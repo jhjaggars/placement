@@ -1,0 +1,1 @@
+The CLAUDE.md file is ready but requires your permission to write. It provides future Claude Code instances with essential information about this OCM Placement controller codebase, including the important note that it's read-only since the component moved to the main OCM repository.
